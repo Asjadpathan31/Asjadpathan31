@@ -99,7 +99,7 @@ A fitness-tracking application with workout records, streak tracking and progres
 
 ### Personal Portfolio
 
-An interactive personal website with a real-time Three.js hero experience.
+A responsive personal website with a custom CSS-built hero illustration, animated details and project case studies.
 
 <sub>HTML · CSS · JAVASCRIPT · THREE.JS</sub>
 
@@ -127,7 +127,7 @@ An interactive personal website with a real-time Three.js hero experience.
 
 </div>
 
-## LET'S CONNECT
+## GITHUB BADGE TOOLKIT\n\nBuilding your own profile README? Try [BadgeLab — GitHub Badge Generator](https://github.com/Asjadpathan31/github_badges), a free browser tool that creates copy-ready Markdown badges for public GitHub profiles.\n\n## LET'S CONNECT
 
 <div align="center">
 
